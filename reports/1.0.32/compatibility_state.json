@@ -1,9 +1,9 @@
 {
   "game_version": "1.0.32",
   "compared_from": "1.0.31",
-  "discord_message_id": null,
+  "discord_message_id": "1576975460246491229",
   "first_evaluated_at": "2026-11-30T14:57:26.736422+00:00",
-  "last_evaluated_at": "2026-11-30T14:57:26.736955+00:00",
+  "last_evaluated_at": "2026-11-30T14:57:29.440095+00:00",
   "mods": {
     "AdventureBackpacks": {
       "initial_status": "GREEN",
